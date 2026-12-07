@@ -83,11 +83,3 @@ DevOps Engineer with hands-on expertise in **container orchestration** (Kubernet
 - Built an automated CI/CD pipeline with **AWS CodePipeline** to build and deploy frontend assets to **S3** behind a global **CloudFront** CDN.
 - Containerized backend services with **Docker** on **EC2** behind an **Nginx** reverse proxy with custom domain routing via **Route 53**.
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=logx1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=logx1&layout=compact&langs_count=8&theme=tokyonight" />
-</div>
